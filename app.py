@@ -5,8 +5,8 @@ import streamlit as st
 import numpy as np
 import pandas as pd
 
-st.title("Web App")
-st.write("**これがstreamlitアプリ**")
+st.title("Web App TEST")
+st.write("**文面変更**")
 
 answer = st.button('Say hello')
 
